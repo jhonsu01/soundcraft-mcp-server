@@ -94,7 +94,7 @@ Les temps sont en **secondes** ; les notes, en **temps** (noires) depuis le déb
 
 ## Prérequis
 
-- **SoundCraft** avec `soundcraft-cli` (testé avec **0.6.1**) ; voir [Plateformes](#plateformes)
+- **SoundCraft** avec `soundcraft-cli` (testé avec **0.21.0**) ; voir [Plateformes](#plateformes)
 - Node.js ≥ 20 (fourni avec Claude Desktop pour les installations `.mcpb`)
 
 ## Installation
@@ -173,7 +173,7 @@ npm run pack:codex  # zip du plugin Codex / DeepSeek Harness
 Test Linux dans Docker (décompressez d'abord `soundcraft-<version>-linux-x86_64.tar.gz`) :
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/soundcraft-0.6.1-linux-x86_64:/opt/soundcraft:ro" -e SOUNDCRAFT_DIR=/opt/soundcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/soundcraft-0.21.0-linux-x86_64:/opt/soundcraft:ro" -e SOUNDCRAFT_DIR=/opt/soundcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Licence

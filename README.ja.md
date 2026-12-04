@@ -94,7 +94,7 @@
 
 ## 必要なもの
 
-- `soundcraft-cli` 付きの **SoundCraft**（**0.6.1** で検証）。[対応プラットフォーム](#対応プラットフォーム)を参照
+- `soundcraft-cli` 付きの **SoundCraft**（**0.21.0** で検証）。[対応プラットフォーム](#対応プラットフォーム)を参照
 - Node.js ≥ 20（`.mcpb` でインストールする場合は Claude Desktop に同梱）
 
 ## インストール
@@ -173,7 +173,7 @@ npm run pack:codex  # Codex / DeepSeek Harness 用プラグイン zip
 Docker での Linux テスト（先に `soundcraft-<バージョン>-linux-x86_64.tar.gz` を展開）：
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/path/to/soundcraft-0.6.1-linux-x86_64:/opt/soundcraft:ro" -e SOUNDCRAFT_DIR=/opt/soundcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/path/to/soundcraft-0.21.0-linux-x86_64:/opt/soundcraft:ro" -e SOUNDCRAFT_DIR=/opt/soundcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## ライセンス
