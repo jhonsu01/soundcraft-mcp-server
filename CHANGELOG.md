@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.1] - 2026-12-05
+### Fixed
+- `SOUNDCRAFT_DIR` naming a folder called like the app (e.g. `D:\Tools\SoundCraft`) was taken for the macOS executable and
+  the folder above it was searched, so `soundcraft-cli` was not found. Now that only happens when the folder does not
+  hold the CLI.
+### Added
+- SoundCraft is also found in `C:\Program Files\ArtCraft\SoundCraft`, where the ArtCraft Launcher installs the Craft apps.
+### Verified
+- Windows 11: unit tests (new install-detection tests fail on 1.0.0) and every end-to-end check pass.
+
 ## [1.0.0] - 2026-10-14
 ### Added
 - First release: 10 tools over SoundCraft's headless engine (`soundcraft-cli mcp`) for Windows, macOS and Linux:

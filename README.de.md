@@ -29,7 +29,7 @@ Geschwister von [designcraft-mcp-server](https://github.com/jhonsu01/designcraft
 
 | Betriebssystem | Zu installierendes SoundCraft-Paket | Wo der Server es findet (ohne Einrichtung) | Status |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI oder portables Zip | `C:\Program Files\SoundCraft`, `%LOCALAPPDATA%\Programs\SoundCraft`, `PATH` | ✅ Geprüft (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI oder portables Zip | `C:\Program Files\SoundCraft`, `C:\Program Files\ArtCraft\SoundCraft`, `%LOCALAPPDATA%\Programs\SoundCraft`, `PATH` | ✅ Geprüft (Windows 11) |
 | **Linux** (x86_64, aarch64, riscv64) | `.deb`, `.rpm` oder `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/soundcraft/bin`, `~/.local/bin`, `PATH` | ✅ Geprüft (Debian 12, ohne Oberfläche) |
 | **macOS** 11+ (Apple Silicon und Intel) | `.dmg` (die App) **plus** `soundcraft-cli-<version>-macos-universal.zip` | `/Applications/SoundCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Unterstützt, noch nicht auf einem Mac getestet |
 
